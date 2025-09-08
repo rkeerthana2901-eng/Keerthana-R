@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keerthana's Portfolio</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #4a148c;
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #4a148c;
+    }
+
+    /* About Section */
+    .about-container {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      text-align: center;
+      justify-content: center;
+    }
+
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #4a148c;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Skills */
+    #skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      list-style: none;
+      justify-content: center;
+    }
+
+    #skills li {
+      background: #e1bee7;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    #skills li img {
+      width: 25px;
+      height: 25px;
+      margin-right: 8px;
+    }
+
+    /* Projects */
+    .project {
+      background: #fff;
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .project img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 8px;
+      margin-bottom: 0.5rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      color: #4a148c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hobbies */
+    #hobbies ul {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      list-style: none;
+      justify-content: center;
+    }
+
+    #hobbies li {
+      background: #d1c4e9;
+      padding: 0.7rem 1.2rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+    }
+
+    #hobbies li img {
+      width: 25px;
+      height: 25px;
+      margin-right: 8px;
+    }
+
+    /* Contact */
+    #contact p {
+      margin: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #contact p img {
+      width: 25px;
+      height: 25px;
+      margin-right: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: #4a148c;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1>Keerthana</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <!-- Placeholder photo (replace with your real photo later) -->
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=400&h=400&fit=crop" 
+           alt="Keerthana Profile Picture" 
+           class="profile-pic">
+      <p>
+        Hi, I'm <strong>Keerthana</strong>, currently pursuing a <strong>BCA degree</strong> at 
+        <strong>Arcot Sri Mahalakshmi Women's College</strong>.  
+        I’m passionate about technology, coding, and building creative projects with HTML, CSS, and JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><img src="https://img.icons8.com/color/48/html-5.png" alt="HTML Icon"> HTML5</li>
+      <li><img src="https://img.icons8.com/color/48/css3.png" alt="CSS Icon"> CSS3</li>
+      <li><img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript Icon"> JavaScript</li>
+      <li><img src="https://img.icons8.com/color/48/responsive.png" alt="Responsive Design Icon"> Responsive Web Design</li>
+      <li><img src="https://img.icons8.com/color/48/idea.png" alt="Problem Solving Icon"> Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <img src="https://via.placeholder.com/400x250" alt="Project 1 Screenshot">
+      <h3>Project 1</h3>
+      <p>A description of your first project goes here.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <img src="https://via.placeholder.com/400x250" alt="Project 2 Screenshot">
+      <h3>Project 2</h3>
+      <p>A description of your second project goes here.</p>
+      <a href="#">View Project</a>
+    </div>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li><img src="https://img.icons8.com/color/48/paint-palette.png" alt="Painting Icon"> Painting</li>
+      <li><img src="https://img.icons8.com/color/48/badminton.png" alt="Badminton Icon"> Playing Badminton</li>
+      <li><img src="https://img.icons8.com/color/48/book.png" alt="Reading Icon"> Reading</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><img src="https://img.icons8.com/color/48/new-post.png" alt="Email Icon"> Email: <a href="mailto:keerthana@example.com">keerthana@example.com</a></p>
+    <p><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn Icon"> LinkedIn: <a href="#">Your LinkedIn</a></p>
+    <p><img src="https://img.icons8.com/color/48/github.png" alt="GitHub Icon"> GitHub: <a href="#">Your GitHub</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Keerthana. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
